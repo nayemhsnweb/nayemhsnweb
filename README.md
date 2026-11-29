@@ -6,8 +6,9 @@
 
 **Full-Stack & WordPress Developer** · **Linux & Server Administration Learner**
 
-[![GitHub](https://img.shields.io/badge/GitHub-jamesfnaim--blip-181717?style=flat-square&logo=github)](https://github.com/jamesfnaim-blip)
-[![DeenTab](https://img.shields.io/badge/Featured-DeenTab%20MV3-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/jamesfnaim-blip/deentab)
+[![GitHub](https://img.shields.io/badge/GitHub-nayemhsnweb-181717?style=flat-square&logo=github)](https://github.com/nayemhsnweb)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nayemdevbd-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayemdevbd)
+[![DeenTab](https://img.shields.io/badge/Featured-DeenTab%20MV3-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/nayemhsnweb/deentab)
 
 </div>
 
@@ -73,5 +74,5 @@ I am a **Full-Stack & WordPress Developer** with hands-on experience in web host
 
 ## Featured Project
 
-### [**DeenTab**](https://github.com/jamesfnaim-blip/deentab) — Chrome Extension (Manifest V3)
+### [**DeenTab**](https://github.com/nayemhsnweb/deentab) — Chrome Extension (Manifest V3)
 A free, open-source, privacy-first browser New Tab extension built with **React**, **TypeScript**, and **Tailwind CSS** featuring client-side API integration, local IndexedDB caching, and a strict no-backend architecture.
